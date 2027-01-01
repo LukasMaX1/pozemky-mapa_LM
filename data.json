@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:25:59.763523+00:00",
+ "generated": "2027-01-01T06:09:35.645171+00:00",
  "settings": {
   "directions": {
    "J": {
@@ -135,15 +135,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 9,
-    "status": "overený"
+    "photos": 9
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "shape": null,
    "access": "spevnená cesta",
@@ -206,15 +206,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 13,
-    "status": "overený"
+    "photos": 13
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -262,12 +262,12 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "chybný",
+    "at": "2027-01-01",
     "issues": [
      "žiadny odkaz nevedie na konkrétny inzerát"
     ],
-    "photos": 0,
-    "status": "chybný"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -285,8 +285,8 @@
    "cadastralArea": null,
    "area": 983,
    "price": 35000,
-   "width": 19,
-   "length": 51,
+   "width": 19.0,
+   "length": 51.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -320,14 +320,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 12,
-    "status": "overený"
+    "photos": 12
    },
    "utilDetail": {
-    "kanalizacia": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "kanalizacia": "v dosahu"
    },
    "shape": null,
    "access": null,
@@ -388,10 +388,10 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 11,
-    "status": "overený"
+    "photos": 11
    },
    "utilDetail": {
     "elektrina": "v dosahu"
@@ -450,16 +450,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
     "kanalizacia": "v dosahu",
-    "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "plyn": "v dosahu"
    },
    "shape": "úzky pás",
    "access": null,
@@ -527,15 +527,15 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 25,
-    "status": "overený"
+    "photos": 25
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "kanalizacia": "v dosahu",
-    "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "plyn": "v dosahu"
    },
    "shape": "úzky pás",
    "access": null,
@@ -706,12 +706,12 @@
    "gone": true,
    "goneReason": "inzerát stiahnutý z portálu",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -745,8 +745,8 @@
    "cadastralArea": null,
    "area": 657,
    "price": 135000,
-   "width": 25,
-   "length": 26,
+   "width": 25.0,
+   "length": 26.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -777,16 +777,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 7,
-    "status": "overený"
+    "photos": 7
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "optika": "na pozemku",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "shape": "pravidelný",
    "access": null,
@@ -817,8 +817,8 @@
    "precise": true,
    "area": 691,
    "price": 119000,
-   "width": 19,
-   "length": 36,
+   "width": 19.0,
+   "length": 36.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -854,16 +854,16 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "optika": "v dosahu",
-    "voda": "v dosahu"
+    "optika": "v dosahu"
    },
    "access": "asfaltová cesta",
    "agent": "RECLOUD Reality a.s.",
@@ -920,15 +920,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 15,
-    "status": "overený"
+    "photos": 15
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -991,15 +991,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "kanalizacia": "žumpa",
-    "voda": "spomenutá"
+    "kanalizacia": "žumpa"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -1032,8 +1032,8 @@
    "cadastralArea": null,
    "area": 810,
    "price": null,
-   "width": 13,
-   "length": 63,
+   "width": 13.0,
+   "length": 63.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -1062,10 +1062,10 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -1095,8 +1095,8 @@
    "cadastralArea": null,
    "area": 929,
    "price": 185800,
-   "width": 25,
-   "length": 37,
+   "width": 25.0,
+   "length": 37.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -1126,15 +1126,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 17,
-    "status": "overený"
+    "photos": 17
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": "pravidelný",
    "access": null,
@@ -1195,14 +1195,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "access": "asfaltová cesta",
    "upOk": true,
@@ -1230,8 +1230,8 @@
    "cadastralArea": null,
    "area": 542,
    "price": 84900,
-   "width": 19,
-   "length": 29,
+   "width": 19.0,
+   "length": 29.0,
    "terrain": null,
    "utilities": {
     "elektrina": true,
@@ -1304,17 +1304,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
-    "issues": [
-     "cena podľa inzerátu 84 900 € (bolo 75 000 €)"
-    ],
-    "photos": 13,
-    "status": "overený"
+    "status": "overený",
+    "at": "2027-01-01",
+    "issues": [],
+    "photos": 13
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "v dosahu",
-    "voda": "v dosahu"
+    "kanalizacia": "v dosahu"
    },
    "shape": "pravidelný",
    "access": "nespevnená cesta",
@@ -1343,8 +1341,8 @@
    "cadastralArea": null,
    "area": 543,
    "price": 65900,
-   "width": 15,
-   "length": 37,
+   "width": 15.0,
+   "length": 37.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -1416,16 +1414,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "optika": "na pozemku",
     "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -1487,15 +1485,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "v dosahu",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": "pravidelný",
    "access": null,
@@ -1566,14 +1564,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "agent": "RR reality, s. r. o.",
    "published": "2026-12-27",
@@ -1599,8 +1597,8 @@
    "cadastralArea": null,
    "area": 726,
    "price": 95000,
-   "width": 19,
-   "length": 72,
+   "width": 19.0,
+   "length": 72.0,
    "terrain": null,
    "utilities": {
     "elektrina": true,
@@ -1645,15 +1643,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 11,
-    "status": "overený"
+    "photos": 11
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "v dosahu",
-    "voda": "v dosahu"
+    "kanalizacia": "v dosahu"
    },
    "shape": "nepravidelný",
    "access": "nespevnená cesta",
@@ -1681,8 +1679,8 @@
    "precise": true,
    "area": 824,
    "price": 90000,
-   "width": 21,
-   "length": 33,
+   "width": 21.0,
+   "length": 33.0,
    "terrain": null,
    "utilities": {
     "elektrina": true,
@@ -1714,15 +1712,15 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "kanalizacia": "spomenutá",
-    "voda": "spomenutá"
+    "kanalizacia": "spomenutá"
    },
    "street": "tichá časť",
    "agent": "ARCHEUS Partners a.s.",
@@ -1780,16 +1778,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "access": "asfaltová cesta",
    "street": "tichá časť",
@@ -1878,17 +1876,17 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 19,
-    "status": "overený"
+    "photos": 19
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "spomenutá",
-    "optika": "spomenutá",
     "plyn": "na pozemku",
-    "voda": "spomenutá"
+    "optika": "spomenutá"
    },
    "shape": "nepravidelný",
    "street": "slepá ulica",
@@ -1918,8 +1916,8 @@
    "cadastralArea": null,
    "area": 505,
    "price": 75750,
-   "width": 15,
-   "length": 34,
+   "width": 15.0,
+   "length": 34.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -1947,14 +1945,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
-    "elektrina": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "elektrina": "v dosahu"
    },
    "shape": "pravidelný",
    "street": "tichá časť",
@@ -1983,8 +1981,8 @@
    "cadastralArea": null,
    "area": 549,
    "price": 82350,
-   "width": 17,
-   "length": 41,
+   "width": 17.0,
+   "length": 41.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -2012,14 +2010,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 9,
-    "status": "overený"
+    "photos": 9
    },
    "utilDetail": {
-    "elektrina": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "elektrina": "v dosahu"
    },
    "upOk": true,
    "agent": "CassaReal s.r.o.",
@@ -2046,8 +2044,8 @@
    "cadastralArea": null,
    "area": 603,
    "price": 90450,
-   "width": 14,
-   "length": 45,
+   "width": 14.0,
+   "length": 45.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -2075,14 +2073,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 9,
-    "status": "overený"
+    "photos": 9
    },
    "utilDetail": {
-    "elektrina": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "elektrina": "v dosahu"
    },
    "street": "tichá časť",
    "upOk": true,
@@ -2142,15 +2140,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "v dosahu"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -2213,12 +2211,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "v dosahu",
@@ -2282,15 +2280,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 14,
-    "status": "overený"
+    "photos": 14
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "žumpa",
-    "voda": "v dosahu"
+    "kanalizacia": "žumpa"
    },
    "access": "asfaltová cesta",
    "street": "tichá časť",
@@ -2320,8 +2318,8 @@
    "cadastralArea": null,
    "area": 558,
    "price": 113000,
-   "width": 18,
-   "length": 31,
+   "width": 18.0,
+   "length": 31.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -2355,10 +2353,10 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 11,
-    "status": "overený"
+    "photos": 11
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -2428,12 +2426,12 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [
      "odkazy uvádzajú rôzne výmery: 610 m², 700 m²"
     ],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {},
    "shape": null,
@@ -2490,10 +2488,10 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "street": "slepá ulica",
    "agent": "Finanzpartner reality",
@@ -2546,14 +2544,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 25,
-    "status": "overený"
+    "photos": 25
    },
    "utilDetail": {
-    "elektrina": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "elektrina": "v dosahu"
    },
    "landType": "poľnohosp. pôda",
    "upOk": false,
@@ -2612,15 +2610,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "shape": null,
    "access": null,
@@ -2679,10 +2677,10 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "agent": "Realitné kancelárie Slovenska",
    "published": "2026-12-30",
@@ -2738,14 +2736,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 7,
-    "status": "overený"
+    "photos": 7
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -2778,8 +2776,8 @@
    "cadastralArea": null,
    "area": 969,
    "price": 125000,
-   "width": 23,
-   "length": 42,
+   "width": 23.0,
+   "length": 42.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -2813,15 +2811,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "plyn": "spomenutá"
    },
    "shape": "pravidelný",
    "access": null,
@@ -2882,12 +2880,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -2943,15 +2941,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "shape": null,
    "access": "spevnená cesta",
@@ -2979,7 +2977,7 @@
    "minutes": 15,
    "lat": 48.8,
    "lng": 21.25,
-   "precise": false,
+   "precise": true,
    "parcel": null,
    "cadastralArea": null,
    "area": 1149,
@@ -3013,22 +3011,19 @@
      "price": 150000
     }
    ],
-   "gone": true,
-   "goneReason": "inzerát stiahnutý z portálu",
+   "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
-    "issues": [
-     "inzerát už na portáli nie je"
-    ],
-    "photos": 0,
-    "status": "zrušený"
+    "status": "overený",
+    "at": "2027-01-01",
+    "issues": [],
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
     "kanalizacia": "v dosahu",
-    "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "plyn": "v dosahu"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -3041,7 +3036,7 @@
    "multi": null,
    "kind": "stavebný",
    "firstPublished": "2025-06-19",
-   "locSource": "stred obce",
+   "locSource": "inzerát (±200 m)",
    "description": "Slnečný pozemok v centre obce Družstvevná pri Hornáde časť Malá Vieska\n\n•\nStavebný pozemok\n\n•\nVýmera pozemku: 1149 m2\n•\nPrístup z novej asfaltovej cesty v novootvorej časti\n• Rovinatý, slnečný pozemok vhodný na výstavbu rodinného domu, situovaný v zastavanej časti novovytvorenej ulice\n• Všetky inžinierske siete: voda, elektrina, kanalizácia, plyn. Dostupné pri pozemku.\n\n•\nNa pozemlu sa nachádza kamenná stavba( bývalá sýpka)\n\n•\nOplotený z 3 strán. Na pozemku sú rodiace ovocné stromy: slivky, jabloň, orech\n\n•\nAutobusová zastávka cca 2 minúty napešo, 5 minút od obchodu\n\n•\nDobré susedské vzťahy\n• Obec sa nachádza len 10 minút od Košíc, s výbornou dostupnosťou autom aj vlakom.\n• Tichá a pokojná lokalita, ideálna pre rodinné bývanie, s príjemnou vidieckou atmosférou.\n\nPríroda na dosah\n• Blízkosť lesa, cyklotrás a turistických chodníkov - ideálne na prechádzky, beh, cyklistiku či hubárčenie.\n• Neďaleko tečie rieka Hornád, ktorá dotvára príjemnú prírodnú scenériu.\n\nKompletná občianska vybavenosť\n• V obci sa nachádzajú potraviny, pošta, základná škola, škôlka, kostol aj reštaurácia.\n• Výhodou je pešia dostupnosť služieb - všetko potrebné máte po ruke.\n\nVýborná dopravná dostupnosť\n• Vlaková stanica a autobusové spojenie umožňujú pohodlné dochádzanie do Košíc aj bez auta.\n• Rýchle napojenie na hlavné cestné ťahy smerom do mesta aj do prírody.\n\nSlnečný pozemok v centre obce\n• Rovinatý/slnečný pozemok (doplniť konkrétne info) vhodný na výstavbu rodinného domu.\n• Všetky inžinierske siete (voda, elektrina, kanalizácia, plyn) dostupné pri pozemku alebo v dosahu.\n\nV prípade záujmu o obhliadku, alebo podrobnejších informácií, kontaktujte realitného makléra ZDENKA HORVÁTHOVÁ ...\n.\n\nZARA REALITY spolupracuje s finančnými špecialistami. Kvalifikovaní odborníci, ktorí majú potrebné znalosti.\nSpolu Vám šetríme Váš čas, aj peniaze...\nZARA REALITY: keď sa sny stávajú realitami...",
    "listingTitle": "Družstevná pri Hornáde-Malá Vieska. Stavebný pozemok všetky IS,1149 m2",
    "id": "druzstevna-pri-hornade-1149",
@@ -3089,12 +3084,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -3153,12 +3148,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": null,
    "shape": null,
@@ -3183,8 +3178,8 @@
    "cadastralArea": null,
    "area": 533,
    "price": 105000,
-   "width": 18,
-   "length": 30,
+   "width": 18.0,
+   "length": 30.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -3261,15 +3256,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 15,
-    "status": "overený"
+    "photos": 15
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "access": "asfaltová cesta",
    "street": "tichá časť",
@@ -3297,8 +3292,8 @@
    "cadastralArea": null,
    "area": 511,
    "price": 60000,
-   "width": 22,
-   "length": 24,
+   "width": 22.0,
+   "length": 24.0,
    "terrain": null,
    "utilities": {
     "elektrina": true,
@@ -3334,17 +3329,17 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 22,
-    "status": "overený"
+    "photos": 22
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "v dosahu",
-    "optika": "v dosahu",
     "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "optika": "v dosahu"
    },
    "shape": null,
    "access": null,
@@ -3411,12 +3406,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -3494,17 +3489,17 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 11,
-    "status": "overený"
+    "photos": 11
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
+    "voda": "spomenutá",
     "kanalizacia": "spomenutá",
-    "optika": "spomenutá",
     "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "optika": "spomenutá",
+    "elektrina": "na pozemku"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -3533,8 +3528,8 @@
    "cadastralArea": null,
    "area": 653,
    "price": 84000,
-   "width": 24,
-   "length": 29,
+   "width": 24.0,
+   "length": 29.0,
    "terrain": null,
    "utilities": {
     "elektrina": true,
@@ -3568,16 +3563,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "spomenutá",
-    "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "plyn": "spomenutá"
    },
    "permit": true,
    "upOk": true,
@@ -3640,12 +3635,12 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [
      "odkazy uvádzajú rôzne výmery: 712 m², 2849 m²"
     ],
-    "photos": 1,
-    "status": "overený"
+    "photos": 1
    },
    "utilDetail": {
     "voda": "spomenutá"
@@ -3698,12 +3693,12 @@
    "priceHistory": [],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -3733,12 +3728,12 @@
    "priceHistory": [],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "chybný",
+    "at": "2027-01-01",
     "issues": [
      "žiadny odkaz nevedie na konkrétny inzerát"
     ],
-    "photos": 0,
-    "status": "chybný"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -3792,16 +3787,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 2,
-    "status": "overený"
+    "photos": 2
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": "nepravidelný",
    "access": null,
@@ -3865,15 +3860,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": "pravidelný",
    "access": null,
@@ -3932,12 +3927,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -4005,14 +4000,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "access": "spevnená cesta",
    "street": "tichá časť",
@@ -4037,8 +4032,8 @@
    "cadastralArea": null,
    "area": 1000,
    "price": 90000,
-   "width": 20,
-   "length": 50,
+   "width": 20.0,
+   "length": 50.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -4068,15 +4063,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "v dosahu",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "spomenutá"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": "pravidelný",
    "access": null,
@@ -4141,12 +4136,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "spomenutá",
@@ -4179,8 +4174,8 @@
    "cadastralArea": null,
    "area": 521,
    "price": 96500,
-   "width": 18,
-   "length": 28,
+   "width": 18.0,
+   "length": 28.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -4209,14 +4204,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
-    "elektrina": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "spomenutá"
    },
    "shape": "pravidelný",
    "access": "spevnená cesta",
@@ -4276,10 +4271,10 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
     "voda": "spomenutá"
@@ -4329,12 +4324,12 @@
    "priceHistory": [],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -4388,15 +4383,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 14,
-    "status": "overený"
+    "photos": 14
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "v dosahu",
-    "voda": "v dosahu"
+    "kanalizacia": "v dosahu"
    },
    "shape": null,
    "access": "spevnená cesta",
@@ -4461,18 +4456,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
-    "issues": [
-     "cena podľa inzerátu 94 900 € (bolo 99 900 €)"
-    ],
-    "photos": 12,
-    "status": "overený"
+    "status": "overený",
+    "at": "2027-01-01",
+    "issues": [],
+    "photos": 12
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "spomenutá",
-    "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "plyn": "spomenutá"
    },
    "shape": "nepravidelný",
    "access": "asfaltová cesta",
@@ -4537,12 +4530,12 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [
      "poloha z portálu je 35 km od obce Haniska pri Prešove – použitý stred obce"
     ],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
     "voda": "na pozemku"
@@ -4613,12 +4606,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "spomenutá",
@@ -4686,14 +4679,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
-    "elektrina": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "elektrina": "v dosahu"
    },
    "agent": "Diamond Reality",
    "published": "2026-11-25",
@@ -4744,12 +4737,12 @@
    "goneReason": "nevidený 7+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -4776,8 +4769,8 @@
    "cadastralArea": "Kapušany",
    "area": 752,
    "price": 84900,
-   "width": 20,
-   "length": 38,
+   "width": 20.0,
+   "length": 38.0,
    "terrain": null,
    "utilities": {},
    "mainRoad": null,
@@ -4803,12 +4796,12 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [
      "poloha z portálu je 77 km od obce Kapušany – použitý stred obce"
     ],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "shape": "pravidelný",
    "access": null,
@@ -4864,12 +4857,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "locSource": "stred obce",
    "id": "kechnec-664",
@@ -4921,12 +4914,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -4960,8 +4953,8 @@
    "cadastralArea": null,
    "area": 664,
    "price": 166000,
-   "width": 21,
-   "length": 33,
+   "width": 21.0,
+   "length": 33.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -4990,14 +4983,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "shape": "pravidelný",
    "access": null,
@@ -5005,7 +4998,7 @@
    "project": null,
    "upOk": null,
    "agent": "Realitné kancelárie Slovenska",
-   "published": "2026-12-27",
+   "published": "2026-12-31",
    "multi": false,
    "firstPublished": "2026-09-25",
    "locSource": "inzerát (±200 m)",
@@ -5060,14 +5053,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
-    "elektrina": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "spomenutá"
    },
    "shape": null,
    "access": "spevnená cesta",
@@ -5126,10 +5119,10 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
     "voda": "nie je"
@@ -5191,14 +5184,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 11,
-    "status": "overený"
+    "photos": 11
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "shape": "pravidelný",
    "access": null,
@@ -5262,15 +5255,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 1,
-    "status": "overený"
+    "photos": 1
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -5330,12 +5323,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "utilDetail": {},
    "shape": null,
@@ -5398,12 +5391,12 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -5462,16 +5455,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 12,
-    "status": "overený"
+    "photos": 12
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -5535,15 +5528,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -5601,15 +5594,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "spomenutá",
-    "voda": "na pozemku"
+    "kanalizacia": "spomenutá"
    },
    "agent": "VRK REAL PLUS, s.r.o.",
    "published": "2026-05-26",
@@ -5667,14 +5660,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -5739,14 +5732,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 16,
-    "status": "overený"
+    "photos": 16
    },
    "utilDetail": {
-    "elektrina": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "elektrina": "v dosahu"
    },
    "shape": "pravidelný",
    "access": null,
@@ -5805,10 +5798,10 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 24,
-    "status": "overený"
+    "photos": 24
    },
    "utilDetail": {
     "voda": "v dosahu"
@@ -5888,12 +5881,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -5955,14 +5948,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
-    "kanalizacia": "v dosahu",
-    "voda": "v dosahu"
+    "voda": "v dosahu",
+    "kanalizacia": "v dosahu"
    },
    "shape": null,
    "access": null,
@@ -5986,15 +5979,15 @@
    "minutes": 15,
    "minutesOrigin": null,
    "originKey": null,
-   "lat": 48.670395,
-   "lng": 21.315172,
-   "precise": false,
+   "lat": 48.6735397,
+   "lng": 21.3130525,
+   "precise": true,
    "parcel": null,
    "cadastralArea": null,
    "area": 794,
    "price": 160000,
-   "width": 23,
-   "length": 34,
+   "width": 23.0,
+   "length": 34.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -6023,23 +6016,20 @@
      "price": 160000
     }
    ],
-   "gone": true,
-   "goneReason": "inzerát stiahnutý z portálu",
+   "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
-    "issues": [
-     "inzerát už na portáli nie je"
-    ],
-    "photos": 0,
-    "status": "zrušený"
+    "status": "overený",
+    "at": "2027-01-01",
+    "issues": [],
+    "photos": 16
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "optika": "spomenutá",
     "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "optika": "spomenutá"
    },
    "shape": null,
    "access": null,
@@ -6052,7 +6042,7 @@
    "kind": "investičný",
    "kindNote": "v texte: investičný, rekreačný",
    "firstPublished": "2026-12-14",
-   "locSource": "stred obce",
+   "locSource": "inzerát (±200 m)",
    "description": "VÝNIMOČNÝ ROVINATÝ POZEMOK 794 m² - ATRAKTÍVNA ADRESA PRE NOVÉ BÝVANIE - BENKOVA - KOŠICE - KRÁSNA\n\nZAUJÍMAVÁ PRÍLEŽITOSŤ PRE INDIVIDUÁLNU VÝSTAVBU AJ INVESTORA\n\nPozemok ktorý ponúka ideálnu kombináciu veľkorysej výmery, rovinatého terénu, nadštandardnej šírky a výbornej polohy v srdci obľúbenej mestskej časti.\nV pôvodnej zastavanej časti Košíc - Krásnej v bezprostrednej blízkosti miestneho úradu.\nPozemok je situovaný v atraktívnej, už etablovanej obytnej časti Krásnej, v prostredí pekných, dokončených a trvalo obývaných rodinných domov s upravenými záhradami. Nejde o novovznikajúcu developerskú zónu, ale o dlhodobo obývanú lokalitu s vybudovanou infraštruktúrou, fungujúcou občianskou vybavenosťou a príjemným rezidenčným charakterom.\n\nZARA REALITY v zastúpení Bc. Radoslava Drobňáka ponúka na predaj atraktívny pozemok s existujúcou tehlovou stavbou s garážou a skladovým zázemím - rodinným domom, na Benkovej ulici.\nZaujímavá príležitosť pre budúceho majiteľa, ale aj pre investora či stavebnú spoločnosť, ktorá hľadá perspektívne miesto na realizáciu moderného rodinného bývania na atraktívnej košickej adrese.\n\nDostupnosť všetkých inžinierskych sietí\n\nVýmera parciel registra C: 794 m²\nNadštandardná šírka: cca 34 m\nDĺžka: cca 23 m\nUvádzaný koeficient zastavanosti: 40 %\nParcela registra E s výmerou 319 m² ako bonus.\nNa hlavný rovinatý pozemok v zadnej časti nadväzuje svahovitý pozemok registra E, porastený vzrastlými stromami.\nJeho význam spočíva predovšetkým v prirodzenom oddelení nehnuteľnosti od okolitého prostredia a pocitu súkromia.\nCelková potenciálna výmera oboch pozemkov predstavuje až 1 113 m².\n\nINFORMÁCIA O STAVEBNEJ UZÁVERE\nZadná časť nehnuteľnosti je dotknutá stavebnou uzáverou.\nPredná časť existujúceho domu sa nachádza mimo jej hranice.\nRozsah prípustnej obnovy zadnej stavby, možnosti jej prepojenia s novostavbou a konkrétne parametre novej výstavby podliehajú podmienkam a schváleniu príslušnými orgánmi.\nV obrazovej dokumentácii je znázornená hranica stavebnej uzávery.\nPre lepšiu predstavu o potenciáli nehnuteľnosti sme pripravili aj ilustračné architektonické vizualizácie možného budúceho stavu, ktoré nepredstavujú schválený stavebný projekt.\nRealitná kancelária disponuje vyjadreniami príslušných orgánov - Mestskej časti Košice - Krásna a Magistrátu mesta Košice, týkajúcimi sa stavebnej uzávery, možností novej výstavby a obnovy existujúcej stavby. Príslušné podklady sú k dispozícii vážnym záujemcom o kúpu nehnuteľnosti.\n\nINŽINIERSKE SIETE: RD je napojený na elektrinu, verejný vodovod, plyn. Optika vedená vzduchom.\nPred nehnuteľnosťou je vedená verejná tlaková kanalizácia. Priamo na pozemku je vybudovaná čerpacia šachta s čerpadlom, napojená na verejnú tlakovú kanalizáciu. Samotný rodinný dom zatiaľ nie je pripojený. K dispozícii je aj pôvodná betónová žumpa.\n\nEXISTUJÚCA STAVBA: Na pozemku sa nachádza pôvodný, neobývaný tehlový rodinný dom v tvare L, kolaudovaný v roku 1970, v technickom stave vyžadujúcom zásadnú stavebnú obnovu.\nZastavaná plocha vrátane garáže: 210,74 m²\nPredpokladaná celková úžitková plocha: cca 165 m²\nČiastočné podpivničenie. Garáž a skladové zázemie\nStrešná konštrukcia a krytina vykazujú známky poškodenia, v interiéri sú viditeľné následky zatekania. Pred prípadnou obnovou odporúčame odborné posúdenie statikom nosných a stropných konštrukcií.\n\nINVESTIČNÝ POTENCIÁL -\nDVE ALTERNATÍVY BUDÚCEHO BÝVANIA\nAtraktivita tejto ponuky spočíva v možnosti vytvoriť moderné rodinné bývanie v lokalite, ktorá už disponuje vybudovanou občianskou vybavenosťou, inžinierskymi sieťami a etablovanou zástavbou rodinných domov.\nPredná časť existujúceho domu s orientačnými rozmermi 14 × 7 m sa nachádza mimo stavebnej uzávery. Vzhľadom na jej technický stav sa ako perspektívne riešenie ponúka jej odstránenie a realizácia novej výstavby.\nVARIANTA 1 -\nMODERNÁ SAMOSTATNÁ NOVOSTAVBA\nVýstavba nového rodinného domu v prednej časti pozemku podľa individuálnych architektonických a dispozičných predstáv.\nPri zastavanej ploche približne 98 m² a realizácii dvoch nadzemných podlaží možno orientačne dosiahnuť 150 -165 m² úžitkovej plochy.\nVeľkorysá výmera pozemku zároveň poskytuje dostatok priestoru na vytvorenie reprezentatívnej záhrady, oddychovej zóny, výsadbu ovocných stromov či pestovanie vlastného ovocia a zeleniny.\n\nVARIANTA 2 - NOVOSTAVBA V KOMBINÁCII S EXISTUJÚCOU TEHLOVOU STAVBOU\nZaujímavou alternatívou je vybudovanie moderného rodinného domu s funkčným prepojením na obnovenú zadnú časť existujúcej tehlovej stavby.\nJej potenciál spočíva v zachovaní už vybudovaného technického a hospodárskeho zázemia:\nGaráž s montážnou jamou. Skladové a úložné priestory. Možnosť využitia ako dielne. Priestor na uskladnenie záhradnej techniky, bicyklov či športového vybavenia\nBudúci majiteľ tak môže získať moderné rodinné bývanie s nadštandardným praktickým zázemím, ktoré pri bežných novostavbách často absentuje.\n\nLOKALITA, KTORÁ ZVYŠUJE ATRAKTIVITU BUDÚCEJ VÝSTAVBY\nBenkova ulica sa nachádza v pôvodnej časti Košíc - Krásnej, v pokojnej zástavbe rodinných domov, v bezprostrednej blízkosti miestneho úradu.\nNa rozdiel od okrajových novovznikajúcich obytných zón ponúka táto lokalita komfort už vybudovanej občianskej vybavenosti a fungujúceho komunitného života.\nV pešej dostupnosti sa nachádza zastávka MHD, pošta, potraviny, mäsiarstvo, reštaurácia, bar a kultúrny dom.\nMestská časť disponuje základnou školou, materskými školami, zdravotným strediskom, službami a pravidelným spojením MHD s centrom Košíc.\nBlízkosť prírody, cyklotrasy pozdĺž rieky Hornád, športovísk, detských ihrísk a obľúbeného oddychového areálu Letná Záhradka vytvára atraktívne prostredie pre rodinné bývanie.\n\nHODNOTA NEHNUTEĽNOSTI NIE JE LEN V TOM, ČO NA NEJ DNES STOJÍ, ALE PREDOVŠETKÝM V TOM, ČO NA NEJ MÔŽE VZNIKNÚŤ.\nModerný rodinný dom možno postaviť na mnohých miestach. Získať však nadštandardne veľký, široký a rovinatý pozemok v pôvodnej zastavanej časti Košíc, s občianskou vybavenosťou na dosah a prirodzeným súkromím, je čoraz vzácnejšou príl",
    "listingTitle": "Košice- Krásna, rovinatý, veľký pozemok 794 m2 ul. Benkova",
    "id": "kosice-krasna-794"
@@ -6069,8 +6059,8 @@
    "cadastralArea": null,
    "area": 816,
    "price": 81600,
-   "width": 21,
-   "length": 46,
+   "width": 21.0,
+   "length": 46.0,
    "terrain": "rovina",
    "utilities": {},
    "mainRoad": null,
@@ -6096,10 +6086,10 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {},
    "shape": null,
@@ -6164,14 +6154,14 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
-    "kanalizacia": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "kanalizacia": "spomenutá"
    },
    "shape": "nepravidelný",
    "access": "nespevnená cesta",
@@ -6237,16 +6227,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 9,
-    "status": "overený"
+    "photos": 9
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "v dosahu",
-    "plyn": "v dosahu",
-    "voda": "na pozemku"
+    "plyn": "v dosahu"
    },
    "shape": "úzky pás",
    "access": null,
@@ -6308,16 +6298,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 17,
-    "status": "overený"
+    "photos": 17
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
     "kanalizacia": "v dosahu",
-    "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "plyn": "v dosahu"
    },
    "shape": null,
    "access": null,
@@ -6386,16 +6376,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 17,
-    "status": "overený"
+    "photos": 17
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": "úzky pás",
    "access": "asfaltová cesta",
@@ -6457,12 +6447,12 @@
    "goneReason": "nevidený 7+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -6533,10 +6523,10 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "shape": null,
    "access": null,
@@ -6597,12 +6587,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -6626,8 +6616,8 @@
    "cadastralArea": null,
    "area": 960,
    "price": 19500,
-   "width": 20,
-   "length": 48,
+   "width": 20.0,
+   "length": 48.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -6673,14 +6663,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
-    "elektrina": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "spomenutá"
    },
    "shape": null,
    "access": "nespevnená cesta",
@@ -6736,6 +6726,14 @@
    ],
    "gone": false,
    "source": "bazos-email",
+   "check": {
+    "status": "neoverený",
+    "at": "2027-01-01",
+    "issues": [
+     "len Bazoš – údaje neoverené z detailu"
+    ],
+    "photos": 0
+   },
    "utilDetail": null,
    "shape": null,
    "access": null,
@@ -6805,15 +6803,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 12,
-    "status": "overený"
+    "photos": 12
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -6878,14 +6876,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {
-    "elektrina": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "spomenutá"
    },
    "shape": null,
    "access": null,
@@ -6961,12 +6959,12 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "utilDetail": null,
    "shape": null,
@@ -7030,12 +7028,12 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -7098,15 +7096,15 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "shape": "úzky pás",
    "access": null,
@@ -7135,7 +7133,7 @@
    "cadastralArea": null,
    "area": 1000,
    "price": 64800,
-   "width": 29,
+   "width": 29.0,
    "length": 34.49,
    "terrain": "svah",
    "utilities": {
@@ -7529,15 +7527,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 17,
-    "status": "overený"
+    "photos": 17
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "access": "asfaltová cesta",
    "upOk": true,
@@ -7597,17 +7595,17 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [
      "odkazy uvádzajú rôzne výmery: 761 m², 800 m²"
     ],
-    "photos": 12,
-    "status": "overený"
+    "photos": 12
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "access": "asfaltová cesta",
    "street": "slepá ulica",
@@ -7668,12 +7666,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -7702,8 +7700,8 @@
    "cadastralArea": null,
    "area": 600,
    "price": 30000,
-   "width": 18,
-   "length": 34,
+   "width": 18.0,
+   "length": 34.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -7741,15 +7739,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "spomenutá"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -7805,12 +7803,12 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -7837,8 +7835,8 @@
    "cadastralArea": "Lemešany",
    "area": 717,
    "price": 53000,
-   "width": 26,
-   "length": 29,
+   "width": 26.0,
+   "length": 29.0,
    "terrain": null,
    "utilities": {
     "elektrina": false,
@@ -7873,10 +7871,10 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "shape": "pravidelný",
    "access": null,
@@ -7951,12 +7949,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -8019,14 +8017,14 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 9,
-    "status": "overený"
+    "photos": 9
    },
    "utilDetail": {
-    "kanalizacia": "žumpa",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "kanalizacia": "žumpa"
    },
    "shape": null,
    "access": null,
@@ -8105,12 +8103,12 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -8169,16 +8167,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -8210,8 +8208,8 @@
    "cadastralArea": null,
    "area": 1191,
    "price": 71460,
-   "width": 20,
-   "length": 60,
+   "width": 20.0,
+   "length": 60.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -8269,15 +8267,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
     "plyn": "spomenutá",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "shape": "úzky pás",
    "access": "asfaltová cesta",
@@ -8301,15 +8299,15 @@
    "title": "Margecany 674 m² Pod horou",
    "direction": "S",
    "minutes": 30,
-   "lat": 48.893997,
-   "lng": 21.012472,
-   "precise": false,
+   "lat": 48.899083147106,
+   "lng": 21.012296676635,
+   "precise": true,
    "parcel": null,
    "cadastralArea": null,
    "area": 674,
    "price": 40440,
-   "width": 11,
-   "length": 60,
+   "width": 11.0,
+   "length": 60.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -8363,20 +8361,17 @@
      "price": 40440
     }
    ],
-   "gone": true,
-   "goneReason": "inzerát stiahnutý z portálu",
+   "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
-    "issues": [
-     "inzerát už na portáli nie je"
-    ],
-    "photos": 0,
-    "status": "zrušený"
+    "status": "overený",
+    "at": "2027-01-01",
+    "issues": [],
+    "photos": 9
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "shape": "úzky pás",
    "access": "asfaltová cesta",
@@ -8390,7 +8385,7 @@
    "kind": "stavebný",
    "kindNote": "v texte: stavebný, rekreačný",
    "firstPublished": "2025-04-23",
-   "locSource": "stred obce",
+   "locSource": "inzerát (±200 m)",
    "description": "ZARA REALITY ponúka EXKLUZÍVNE na predaj:\n\nSlnečný stavebný pozemok s nádherným výhľadom v obci Margecany.\nIdeálny pre výstavbu rodinného domu, v pokojnej časti obce s výbornou dostupnosťou a kompletnou občianskou vybavenosťou.\nObec susedí s vodnou nádržou Ružín, ktorá ponúka rekreačné možnosti, oddych, prechádzky, turistiku, hubárčenie, kúpanie, vodné športy a rybolov.\n\nPOZEMOK o celkovej výmere 674 m², Parcela registra C, číslo 2348/1\n\nPodľa územného plánu obce Margecany, je parcela umiestnená v časti regulačnom bloku 33c, ktorý má obytnú funkciu, určená ako plochy a objekty rodinných domov. V danej lokalite už prebieha výstavba. K lokalite je vedená asfaltová prístupová cesta, neskôr kamenistá - spevnená. Pozemok je mierne svahovitý, s rozmermi 11x60m.\n\nINŽINIERSKE SIETE : V budúcnosti sú plánované kompletné inžinierske siete a plnohodnotná prístupová cesta.\n\nLOKALITA:\nMargecany sú vyhľadávaná obec na rozhraní Slovenského rudohoria a Volovských vrchov.\nJazero Ružín len 3 minúty autom - ideálne na rybolov, kúpanie, vodné športy a turistiku.\nDo Košíc či Prešova sa dostanete za cca 30 minút autom, autobusom či vlakom\nŽelezničný uzol - výborná vlaková dostupnosť aj smerom na Spiš, Poprad, Prešov a Košice.\n\nVynikajúca občianska vybavenosť: nájdete tu: školu, škôlku, umeleckú školu, potraviny CBA a Agro milk, 2 obvodných lekárov,detskú lekárku, lekáreň, zubárov, poštu, kostol, reštaurácie, športoviská, drogériu, mäsiarne, železiarstvo, odevy, obuv, obecný úrad, teda všetko potrebné pre bežný život.\nDobré podmienky pre rodiny s deťmi. Organizujú sa miestne kultúrne a športové podujatia, ktoré spájajú obyvateľov.\nBlízkosť Ružínskej priehrady, Bodvy, Margecianskeho tunela, ale aj blízkych miest ako Krompachy či Gelnica dáva množstvo možností na víkendový oddych a výlety.\nMenšia obec, ktorá spravidla ponúka viac priateľských susedských vzťahov, pocit bezpečia a komunity.\n\n***\nKúpa domu je dôležitým krokom v živote každého človeka.\nNenechajte nič na náhodu a v prípade záujmu o obhliadku, podrobnejších informácií, kontaktujte realitného makléra:\nIng. Rastislav Leško na : ...\nsms-kou, alebo emailom na ...\n\nZARA REALITY: Keď sa sny stávajú realitami...\nSpolupracujeme s finančnými špecialistami. Kvalifikovaní odborníci, ktorí majú potrebné znalosti a ušetria Vám čas, aj peniaze...",
    "listingTitle": "MARGECANY Stavebný pozemok 674 m² - lokalita Pod horou",
    "id": "margecany-674"
@@ -8407,8 +8402,8 @@
    "cadastralArea": null,
    "area": 800,
    "price": 57000,
-   "width": 16,
-   "length": 50,
+   "width": 16.0,
+   "length": 50.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -8443,16 +8438,16 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "plyn": "spomenutá"
    },
    "shape": "pravidelný",
    "access": "nespevnená cesta",
@@ -8467,8 +8462,8 @@
    "kindNote": "v texte: stavebný, poľnohospodársky",
    "firstPublished": "2026-01-19",
    "locSource": "stred obce",
-   "description": "Realitná kancelária HALO reality a Štefan Jurčišin, kontakt: ...\n, nehnuteľnosť s ID: GL-71922:\nExkluzívne ponúkame na predaj slnečný, mierne svahovitý, stavebný pozemok, v\nosobnom vlastníctve, v tichej, vyhľadávanej lokalite v obci Margecany, okres Gelnica.\n\nPozemok o celkovej výmere 800 m2 a rozmeroch cca 16x50 m je evidovaný na\nparcele registra C ako trvalý trávny porast, umiestnený mimo zastavaného územia obce. V blízkosti pozemku sú rozostavané stavby rodinných domov.\n\nToho času je v tejto oblasti už započatá elektrická NN rozvodná sieť (správca siete VSD, a.s.), je plánované rozšírenie vodovodnej siete a kanalizácie (Podtatranskou vodárenskou spoločnosťou), s plynofikáciou sa v tejto oblasti neuvažuje. K pozemku je vytýčená na katastrálnej mape prístupová cesta, toho času ešte nespevnená. Geodetom sú zamerané a vytýčené hranice pozemku.\n\nLOKALITA:\n- v obci Margecany sa nachádza MŠ, ZŠ pre prvý a druhý stupeň, telocvičňa, ZUŠ,\nsamostatné ambulancie praktického lekára pre detí, dorast a dospelých, rozvodná\nsieť plynu, verejný vodovod, kanalizácia pripojená ČOV, zneškodňovaný\nkomunálny odpad, predajne potravinového a nepotravinového tovaru,\npohostinstvo, pošta a pod.\n- obec Margecany je dopravným železničným uzlom s ľahkou dostupnosťou\nvlakom, autobusom, autom smer Košice, Prešov cez Klenov , Gelnica, Prakovce a\nďalej,\n- rozprestiera sa v prírodnom prostredí neďaleko Ružína, s možnosťou využitia\nponúkaných atrakcií, v blízkom okolí,\n- okolie Margecian ponúka bohaté turistické možnosti, zber lesných plodov a\nliečivých rastlín,\n- zaujímavosťou je aj osvetlený historický Margeciansky tunel, cez ktorý vedie\nmiestna účelová komunikácia.\n,\nPri vážnom záujme neváhajte ma kontaktovať, rád Vám poskytnem doplňujúce\ninformácie, zároveň naplánujeme spoločnú obhliadku. Pri vážnom záujme a rýchlom jednaní dohoda na cene možná.\n\nNÁZOR MAKLÉRA:\n- výhodná kúpa nehnuteľnosti v obci Margecany, určite odporúčam.\n\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\n\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU.",
-   "listingTitle": "HALO reality - Predaj, pozemok pre rodinný dom 800 m2 Margecany - EXKLUZÍVNE HALO REALITY",
+   "description": "Realitná kancelária HALO reality a Štefan Jurčišin, kontakt: ...\n, nehnuteľnosť s ID: GL-71922:\nExkluzívne ponúkame na predaj slnečný, mierne svahovitý, stavebný pozemok, v\nosobnom vlastníctve, v tichej, vyhľadávanej lokalite v obci Margecany, okres Gelnica.\n\nPozemok o celkovej výmere 800 m2 a rozmeroch cca 16x50 m je evidovaný na\nparcele registra C ako trvalý trávny porast, umiestnený mimo zastavaného územia obce. V blízkosti pozemku sú rozostavané stavby rodinných domov.\n\nToho času je v tejto oblasti už započatá elektrická NN rozvodná sieť (správca siete VSD, a.s.), je plánované rozšírenie vodovodnej siete a kanalizácie (Podtatranskou vodárenskou spoločnosťou), s plynofikáciou sa v tejto oblasti neuvažuje. K pozemku je vytýčená na katastrálnej mape prístupová cesta, toho času ešte nespevnená. Geodetom sú zamerané a vytýčené hranice pozemku.\n\nLOKALITA:\n- v obci Margecany sa nachádza MŠ, ZŠ pre prvý a druhý stupeň, telocvičňa, ZUŠ,\nsamostatné ambulancie praktického lekára pre detí, dorast a dospelých, rozvodná\nsieť plynu, verejný vodovod, kanalizácia pripojená ČOV, zneškodňovaný\nkomunálny odpad, predajne potravinového a nepotravinového tovaru,\npohostinstvo, pošta a pod.\n- obec Margecany je dopravným železničným uzlom s ľahkou dostupnosťou\nvlakom, autobusom, autom smer Košice, Prešov cez Klenov , Gelnica, Prakovce a\nďalej,\n- rozprestiera sa v prírodnom prostredí neďaleko Ružína, s možnosťou využitia\nponúkaných atrakcií, v blízkom okolí,\n- okolie Margecian ponúka bohaté turistické možnosti, zber lesných plodov a\nliečivých rastlín,\n- zaujímavosťou je aj osvetlený historický Margeciansky tunel, cez ktorý vedie\nmiestna účelová komunikácia.\n,\nPri vážnom záujme neváhajte ma kontaktovať, rád Vám poskytnem doplňujúce\ninformácie, zároveň naplánujeme spoločnú obhliadku. Pri vážnom záujme a rýchlom jednaní dohoda na cene možná.\n\nNÁZOR MAKLÉRA:\n- výhodná kúpa nehnuteľnosti v obci Margecany, určite odporúčam.\n\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\n\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU - u nás nájdete viac ako 1 300 aktuálnych ponúk.",
+   "listingTitle": "HALO reality - Predaj, pozemok pre rodinný dom 800 m2 Margecany - ZNÍŽENÁ CENA",
    "id": "margecany-800"
   },
   {
@@ -8515,10 +8510,10 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 1,
-    "status": "overený"
+    "photos": 1
    },
    "utilDetail": null,
    "shape": "úzky pás",
@@ -8584,16 +8579,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 13,
-    "status": "overený"
+    "photos": 13
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "optika": "na pozemku",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -8658,15 +8653,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 9,
-    "status": "overený"
+    "photos": 9
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
     "optika": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -8728,16 +8723,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 12,
-    "status": "overený"
+    "photos": 12
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "spomenutá",
-    "optika": "spomenutá",
-    "voda": "spomenutá"
+    "optika": "spomenutá"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -8797,16 +8792,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 19,
-    "status": "overený"
+    "photos": 19
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "optika": "na pozemku",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "access": "asfaltová cesta",
    "permit": true,
@@ -8870,15 +8865,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "plyn": "spomenutá"
    },
    "shape": null,
    "access": null,
@@ -8940,15 +8935,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 7,
-    "status": "overený"
+    "photos": 7
    },
    "utilDetail": {
-    "kanalizacia": "žumpa",
+    "voda": "na pozemku",
     "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "shape": "nepravidelný",
    "access": "asfaltová cesta",
@@ -8998,12 +8993,12 @@
    "priceHistory": [],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -9055,15 +9050,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "žumpa",
-    "voda": "v dosahu"
+    "kanalizacia": "žumpa"
    },
    "shape": "pravidelný",
    "access": null,
@@ -9133,12 +9128,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -9223,12 +9218,12 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "utilDetail": {},
    "shape": null,
@@ -9256,8 +9251,8 @@
    "cadastralArea": null,
    "area": 905,
    "price": 89595,
-   "width": 22,
-   "length": 41,
+   "width": 22.0,
+   "length": 41.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -9303,16 +9298,16 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [
      "odkazy uvádzajú rôzne výmery: 1 m², 905 m²"
     ],
-    "photos": 7,
-    "status": "overený"
+    "photos": 7
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "elektrina": "na pozemku"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -9396,15 +9391,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 1,
-    "status": "overený"
+    "photos": 1
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "kanalizacia": "spomenutá",
-    "optika": "spomenutá",
-    "voda": "spomenutá"
+    "optika": "spomenutá"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -9430,8 +9425,8 @@
    "cadastralArea": null,
    "area": 823,
    "price": 87900,
-   "width": 22,
-   "length": 38,
+   "width": 22.0,
+   "length": 38.0,
    "terrain": "rovina",
    "utilities": {},
    "mainRoad": null,
@@ -9468,10 +9463,10 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 2,
-    "status": "overený"
+    "photos": 2
    },
    "agent": "ELI REAL realitná kancelária",
    "published": "2026-12-26",
@@ -9582,16 +9577,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 1,
-    "status": "overený"
+    "photos": 1
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "optika": "v dosahu",
     "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "optika": "v dosahu"
    },
    "access": "asfaltová cesta",
    "street": "tichá časť",
@@ -9649,14 +9644,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 13,
-    "status": "overený"
+    "photos": 13
    },
    "utilDetail": {
-    "elektrina": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "spomenutá"
    },
    "agent": "ADOMIS, realitná spoločnosť",
    "published": "2026-12-25",
@@ -9679,8 +9674,8 @@
    "cadastralArea": null,
    "area": 695,
    "price": 29990,
-   "width": 7,
-   "length": 97,
+   "width": 7.0,
+   "length": 97.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -9712,10 +9707,10 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
     "elektrina": "v dosahu"
@@ -9776,15 +9771,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa"
    },
    "shape": "štvorcový",
    "access": null,
@@ -9844,12 +9839,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "utilDetail": {},
    "shape": null,
@@ -9909,16 +9904,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 14,
-    "status": "overený"
+    "photos": 14
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "plyn": "v dosahu"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -9986,12 +9981,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -10056,15 +10051,15 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 17,
-    "status": "overený"
+    "photos": 17
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -10072,7 +10067,7 @@
    "project": null,
    "upOk": true,
    "agent": "Realitná kancelária",
-   "published": "2026-12-30",
+   "published": "2026-12-31",
    "multi": true,
    "kind": "stavebný",
    "firstPublished": "2026-12-02",
@@ -10125,14 +10120,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "na pozemku"
    },
    "street": "tichá časť",
    "agent": "TOBI Real s.r.o.",
@@ -10195,15 +10190,15 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 17,
-    "status": "overený"
+    "photos": 17
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -10235,8 +10230,8 @@
    "cadastralArea": null,
    "area": 621,
    "price": 113000,
-   "width": 19,
-   "length": 33,
+   "width": 19.0,
+   "length": 33.0,
    "terrain": "rovina",
    "utilities": {
     "elektrina": true,
@@ -10288,17 +10283,17 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "optika": "na pozemku",
     "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -10359,16 +10354,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 7,
-    "status": "overený"
+    "photos": 7
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
     "kanalizacia": "v dosahu",
-    "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "plyn": "v dosahu"
    },
    "shape": "pravidelný",
    "access": null,
@@ -10429,14 +10424,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -10492,12 +10487,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "street": "tichá časť",
    "agent": "JKV REAL",
@@ -10556,16 +10551,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "nie je",
     "elektrina": "na pozemku",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "plyn": "na pozemku",
-    "voda": "nie je"
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -10619,12 +10614,12 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "chybný",
+    "at": "2027-01-01",
     "issues": [
      "žiadny odkaz nevedie na konkrétny inzerát"
     ],
-    "photos": 0,
-    "status": "chybný"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -10685,15 +10680,15 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 16,
-    "status": "overený"
+    "photos": 16
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "žumpa",
-    "voda": "v dosahu"
+    "kanalizacia": "žumpa"
    },
    "street": "tichá časť",
    "agent": "RECLOUD Reality a.s.",
@@ -10720,7 +10715,7 @@
    "cadastralArea": null,
    "area": 502,
    "price": 104990,
-   "width": 17,
+   "width": 17.0,
    "length": 29.5,
    "terrain": "rovina",
    "utilities": {
@@ -10758,14 +10753,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 13,
-    "status": "overený"
+    "photos": 13
    },
    "utilDetail": {
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -10813,10 +10808,6 @@
     },
     {
      "portal": "Nehnuteľnosti.sk",
-     "url": "https://www.nehnutelnosti.sk/detail/JuYMC1TDxXh/na-predaj-stavebny-pozemok-831-m2-kosice-ploske"
-    },
-    {
-     "portal": "Nehnuteľnosti.sk",
      "url": "https://www.nehnutelnosti.sk/detail/JumWi7h1D2G/na-predaj-stavebny-pozemok-831-m2-kosice-ploske"
     }
    ],
@@ -10830,10 +10821,10 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 11,
-    "status": "overený"
+    "photos": 11
    },
    "street": "tichá časť",
    "agent": "Reality s VAMI s.r.o.",
@@ -10886,10 +10877,10 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 7,
-    "status": "overený"
+    "photos": 7
    },
    "upOk": true,
    "agent": "Realitné kancelárie",
@@ -10952,16 +10943,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -10994,8 +10985,8 @@
    "cadastralArea": null,
    "area": 1006,
    "price": 75450,
-   "width": 25,
-   "length": 41,
+   "width": 25.0,
+   "length": 41.0,
    "terrain": "mierny svah",
    "utilities": {},
    "mainRoad": null,
@@ -11044,10 +11035,10 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "upOk": true,
    "agent": "Invest & Real realitná spoločnosť s. r. o.",
@@ -11106,15 +11097,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 18,
-    "status": "overený"
+    "photos": 18
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": "úzky pás",
    "access": null,
@@ -11175,16 +11166,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "v dosahu",
     "kanalizacia": "spomenutá",
-    "plyn": "v dosahu",
-    "voda": "spomenutá"
+    "plyn": "v dosahu"
    },
    "shape": null,
    "access": "spevnená cesta",
@@ -11248,15 +11239,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "kanalizacia": "spomenutá",
-    "voda": "spomenutá"
+    "kanalizacia": "spomenutá"
    },
    "street": "tichá časť",
    "project": true,
@@ -11319,15 +11310,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "v dosahu",
-    "voda": "v dosahu"
+    "kanalizacia": "v dosahu"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -11377,12 +11368,12 @@
    "priceHistory": [],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "chybný",
+    "at": "2027-01-01",
     "issues": [
      "žiadny odkaz nevedie na konkrétny inzerát"
     ],
-    "photos": 0,
-    "status": "chybný"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -11432,15 +11423,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 12,
-    "status": "overený"
+    "photos": 12
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "spomenutá"
+    "kanalizacia": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -11484,12 +11475,12 @@
    "priceHistory": [],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "chybný",
+    "at": "2027-01-01",
     "issues": [
      "žiadny odkaz nevedie na konkrétny inzerát"
     ],
-    "photos": 0,
-    "status": "chybný"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -11539,12 +11530,12 @@
    "gone": true,
    "goneReason": "inzerát stiahnutý z portálu",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -11577,8 +11568,8 @@
    "cadastralArea": null,
    "area": 520,
    "price": 144900,
-   "width": 23,
-   "length": 23,
+   "width": 23.0,
+   "length": 23.0,
    "terrain": null,
    "utilities": {
     "elektrina": true,
@@ -11613,16 +11604,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 1,
-    "status": "overený"
+    "photos": 1
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "optika": "na pozemku",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "shape": "štvorcový",
    "access": null,
@@ -11655,8 +11646,8 @@
    "cadastralArea": null,
    "area": 603,
    "price": 93000,
-   "width": 20,
-   "length": 29,
+   "width": 20.0,
+   "length": 29.0,
    "terrain": "mierny svah",
    "utilities": {
     "elektrina": true,
@@ -11685,14 +11676,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 4,
-    "status": "overený"
+    "photos": 4
    },
    "utilDetail": {
-    "elektrina": "na pozemku",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "na pozemku"
    },
    "access": "spevnená cesta",
    "street": "tichá časť",
@@ -11755,18 +11746,18 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [
      "poloha z portálu je 5638 km od obce Sady nad Torysou (Byster) – použitý stred obce"
     ],
-    "photos": 10,
-    "status": "overený"
+    "photos": 10
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
     "kanalizacia": "spomenutá",
-    "plyn": "spomenutá",
-    "voda": "spomenutá"
+    "plyn": "spomenutá"
    },
    "shape": null,
    "access": "spevnená cesta",
@@ -11826,12 +11817,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "locSource": "stred obce",
    "id": "sady-nad-torysou-932"
@@ -11885,17 +11876,17 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "optika": "na pozemku",
     "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "street": "tichá časť",
    "agent": "Realitná kancelária",
@@ -11962,14 +11953,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 19,
-    "status": "overený"
+    "photos": 19
    },
    "utilDetail": {
-    "optika": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "optika": "spomenutá"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -12037,14 +12028,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 20,
-    "status": "overený"
+    "photos": 20
    },
    "utilDetail": {
-    "optika": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "optika": "spomenutá"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -12114,12 +12105,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "spomenutá",
@@ -12192,15 +12183,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 13,
-    "status": "overený"
+    "photos": 13
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "spomenutá"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": null,
    "access": null,
@@ -12266,14 +12257,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 9,
-    "status": "overený"
+    "photos": 9
    },
    "utilDetail": {
-    "elektrina": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "spomenutá"
    },
    "shape": "nepravidelný",
    "access": "nespevnená cesta",
@@ -12343,17 +12334,17 @@
    "gone": false,
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "spomenutá",
     "kanalizacia": "žumpa / bez kanalizácie",
-    "optika": "na pozemku",
     "plyn": "v dosahu",
-    "voda": "na pozemku"
+    "optika": "na pozemku"
    },
    "shape": "nepravidelný",
    "access": null,
@@ -12414,14 +12405,14 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 2,
-    "status": "overený"
+    "photos": 2
    },
    "utilDetail": {
-    "elektrina": "spomenutá",
-    "voda": "spomenutá"
+    "voda": "spomenutá",
+    "elektrina": "spomenutá"
    },
    "shape": null,
    "access": null,
@@ -12480,10 +12471,10 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {},
    "shape": "pravidelný",
@@ -12547,14 +12538,14 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 11,
-    "status": "overený"
+    "photos": 11
    },
    "utilDetail": {
-    "kanalizacia": "žumpa",
-    "voda": "na pozemku"
+    "voda": "na pozemku",
+    "kanalizacia": "žumpa"
    },
    "shape": "pravidelný",
    "access": "asfaltová cesta",
@@ -12615,16 +12606,16 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -12657,8 +12648,8 @@
    "cadastralArea": null,
    "area": 1000,
    "price": 120000,
-   "width": 15,
-   "length": 60,
+   "width": 15.0,
+   "length": 60.0,
    "terrain": null,
    "utilities": {
     "elektrina": true,
@@ -12713,16 +12704,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
     "kanalizacia": "na pozemku",
-    "plyn": "na pozemku",
-    "voda": "na pozemku"
+    "plyn": "na pozemku"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -12774,12 +12765,12 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -12825,15 +12816,15 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 3,
-    "status": "overený"
+    "photos": 3
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "kanalizacia": "spomenutá",
-    "voda": "spomenutá"
+    "kanalizacia": "spomenutá"
    },
    "access": "asfaltová cesta",
    "street": "tichá časť",
@@ -12896,15 +12887,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "spomenutá",
     "elektrina": "spomenutá",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "spomenutá"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": null,
    "access": "asfaltová cesta",
@@ -12965,12 +12956,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": null,
    "shape": null,
@@ -13042,15 +13033,15 @@
    "gone": false,
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 8,
-    "status": "overený"
+    "photos": 8
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "shape": "nepravidelný",
    "access": null,
@@ -13114,16 +13105,16 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
     "kanalizacia": "v dosahu",
-    "plyn": "v dosahu",
-    "voda": "v dosahu"
+    "plyn": "v dosahu"
    },
    "agent": "Realitné kancelárie SR",
    "published": "2026-12-27",
@@ -13170,12 +13161,12 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "invalid": true,
    "locSource": "stred obce",
@@ -13224,15 +13215,15 @@
    ],
    "gone": false,
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 5,
-    "status": "overený"
+    "photos": 5
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "access": "asfaltová cesta",
    "upOk": true,
@@ -13288,12 +13279,12 @@
    "goneReason": "nevidený 21+ dní",
    "source": "bazos-email",
    "check": {
-    "at": "2026-12-31",
+    "status": "neoverený",
+    "at": "2027-01-01",
     "issues": [
      "len Bazoš – údaje neoverené z detailu"
     ],
-    "photos": 0,
-    "status": "neoverený"
+    "photos": 0
    },
    "shape": null,
    "access": null,
@@ -13351,15 +13342,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 2,
-    "status": "overený"
+    "photos": 2
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "na pozemku",
-    "voda": "na pozemku"
+    "kanalizacia": "na pozemku"
    },
    "shape": null,
    "access": null,
@@ -13426,15 +13417,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 16,
-    "status": "overený"
+    "photos": 16
    },
    "utilDetail": {
+    "voda": "v dosahu",
     "elektrina": "v dosahu",
-    "kanalizacia": "v dosahu",
-    "voda": "v dosahu"
+    "kanalizacia": "v dosahu"
    },
    "shape": null,
    "access": null,
@@ -13503,12 +13494,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
@@ -13574,15 +13565,15 @@
    "gone": false,
    "source": "web",
    "check": {
-    "at": "2026-12-31",
+    "status": "overený",
+    "at": "2027-01-01",
     "issues": [],
-    "photos": 6,
-    "status": "overený"
+    "photos": 6
    },
    "utilDetail": {
+    "voda": "na pozemku",
     "elektrina": "na pozemku",
-    "kanalizacia": "žumpa / bez kanalizácie",
-    "voda": "na pozemku"
+    "kanalizacia": "žumpa / bez kanalizácie"
    },
    "shape": null,
    "access": null,
@@ -13648,12 +13639,12 @@
    "goneReason": "inzerát stiahnutý z portálu",
    "source": "rk",
    "check": {
-    "at": "2026-12-31",
+    "status": "zrušený",
+    "at": "2027-01-01",
     "issues": [
      "inzerát už na portáli nie je"
     ],
-    "photos": 0,
-    "status": "zrušený"
+    "photos": 0
    },
    "utilDetail": {
     "elektrina": "na pozemku",
